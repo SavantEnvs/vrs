@@ -1,0 +1,9 @@
+project: savantenvs/vrs
+target: fuzz_file_spec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_file_spec/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_file_spec
+    libfuzzer: true
+    timeout: 30

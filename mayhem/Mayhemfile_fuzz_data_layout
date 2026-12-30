@@ -1,0 +1,9 @@
+project: savantenvs/vrs
+target: fuzz_data_layout
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_data_layout/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_data_layout
+    libfuzzer: true
+    timeout: 30
